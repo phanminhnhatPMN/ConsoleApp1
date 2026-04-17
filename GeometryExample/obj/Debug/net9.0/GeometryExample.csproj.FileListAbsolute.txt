@@ -1,0 +1,15 @@
+c:\Users\Admin\RiderProjects\ConsoleApp1\GeometryExample\bin\Debug\net9.0\GeometryExample.exe
+c:\Users\Admin\RiderProjects\ConsoleApp1\GeometryExample\bin\Debug\net9.0\GeometryExample.deps.json
+c:\Users\Admin\RiderProjects\ConsoleApp1\GeometryExample\bin\Debug\net9.0\GeometryExample.runtimeconfig.json
+c:\Users\Admin\RiderProjects\ConsoleApp1\GeometryExample\bin\Debug\net9.0\GeometryExample.dll
+c:\Users\Admin\RiderProjects\ConsoleApp1\GeometryExample\bin\Debug\net9.0\GeometryExample.pdb
+c:\Users\Admin\RiderProjects\ConsoleApp1\GeometryExample\obj\Debug\net9.0\GeometryExample.GeneratedMSBuildEditorConfig.editorconfig
+c:\Users\Admin\RiderProjects\ConsoleApp1\GeometryExample\obj\Debug\net9.0\GeometryExample.AssemblyInfoInputs.cache
+c:\Users\Admin\RiderProjects\ConsoleApp1\GeometryExample\obj\Debug\net9.0\GeometryExample.AssemblyInfo.cs
+c:\Users\Admin\RiderProjects\ConsoleApp1\GeometryExample\obj\Debug\net9.0\GeometryExample.csproj.CoreCompileInputs.cache
+c:\Users\Admin\RiderProjects\ConsoleApp1\GeometryExample\obj\Debug\net9.0\GeometryExample.sourcelink.json
+c:\Users\Admin\RiderProjects\ConsoleApp1\GeometryExample\obj\Debug\net9.0\GeometryExample.dll
+c:\Users\Admin\RiderProjects\ConsoleApp1\GeometryExample\obj\Debug\net9.0\refint\GeometryExample.dll
+c:\Users\Admin\RiderProjects\ConsoleApp1\GeometryExample\obj\Debug\net9.0\GeometryExample.pdb
+c:\Users\Admin\RiderProjects\ConsoleApp1\GeometryExample\obj\Debug\net9.0\GeometryExample.genruntimeconfig.cache
+c:\Users\Admin\RiderProjects\ConsoleApp1\GeometryExample\obj\Debug\net9.0\ref\GeometryExample.dll
